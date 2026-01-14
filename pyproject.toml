@@ -1,0 +1,28 @@
+[project]
+name = "mypythonlib"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Prestgg1",email = "prestgg12@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "mypythonlib", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.14.11,<0.15.0)",
+    "maturin (>=1.11.5,<2.0.0)"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

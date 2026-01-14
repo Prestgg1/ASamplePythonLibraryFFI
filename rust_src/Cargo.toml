@@ -1,0 +1,11 @@
+[package]
+name = "rust_ops"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rust_ops"
+crate-type = ["cdylib"] # Python üçün dinamik kitabxana
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
